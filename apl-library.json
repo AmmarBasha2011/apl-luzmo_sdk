@@ -1,9 +1,9 @@
 {
-  "name": "luzmo_sdk",
+  "name": "luzmo",
   "package": "luzmo-sdk",
   "version": "1.0.0",
-  "title": "مكتبة luzmo_sdk للغة APL",
-  "description": "مكتبة luzmo_sdk للغة APL. كلمات عربية للغة APL تلف حزمة luzmo.",
+  "title": "مكتبة luzmo للغة APL",
+  "description": "مكتبة luzmo للغة APL. كلمات عربية للغة APL تلف حزمة luzmo.",
   "entry": "luzmo_sdk_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
